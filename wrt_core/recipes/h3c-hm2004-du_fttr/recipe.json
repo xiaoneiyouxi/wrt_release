@@ -32,7 +32,7 @@
       },
       "luci-app-fttr": {
         "gitUrl": "https://github.com/xiaoneiyouxi/luci-app-fttr.git",
-        "branch": "package",
+        "branch": "main",
         "depth": 1
       },
       "qwe-qaq-luci-app": {
@@ -59,7 +59,7 @@
       },
       {
         "source": "luci-app-fttr",
-        "path": ".",
+        "path": "package/luci-app-fttr",
         "packageName": "luci-app-fttr"
       },
       {
