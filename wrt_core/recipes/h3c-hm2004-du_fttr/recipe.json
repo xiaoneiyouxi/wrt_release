@@ -26,7 +26,7 @@
     "removeFeeds": [],
     "importPackagesRegistry": {
       "openwrt-fttr": {
-        "gitUrl": "https://github.com/LazuliKao/openwrt-fttr.git",
+        "gitUrl": "https://github.com/xiaoneiyouxi/openwrt-fttr.git",
         "branch": "main",
         "depth": 1
       },
