@@ -6,6 +6,10 @@ on:
       - "💥"
     paths:
       - ".github/workflows/build-hm2004-test.yml"
+      - ".github/workflows/release_wrt.yml"
+      - "wrt_core/compilecfg/lk_h3c_hm2004_du.ini"
+      - "wrt_core/recipes/h3c-hm2004-du_fttr/recipe.json"
+      - "wrt_core/recipes/portweaver/recipe.json"
   workflow_dispatch:
 
 permissions:
