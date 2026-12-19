@@ -69,6 +69,11 @@ on:
         required: false
         description: Ophub board, platform, or underscore-separated boards
         default: bdy-g98
+      test_only:
+        type: boolean
+        required: false
+        description: Build artifacts only; do not publish a release or upload externally
+        default: false
 
 env:
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -346,6 +351,7 @@ jobs:
           retention-days: 1
 
   github-release:
+    if: ${{ !inputs.test_only }}
     needs: build
     runs-on: ubuntu-24.04
     steps:
@@ -392,6 +398,7 @@ jobs:
           fi
 
   rclone-upload:
+    if: ${{ !inputs.test_only }}
     needs: build
     runs-on: ubuntu-24.04
     steps:
