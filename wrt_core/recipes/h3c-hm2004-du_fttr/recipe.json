@@ -31,12 +31,12 @@
         "depth": 1
       },
       "luci-app-fttr": {
-        "gitUrl": "https://github.com/LazuliKao/luci-app-fttr.git",
+        "gitUrl": "https://github.com/xiaoneiyouxi/luci-app-fttr.git",
         "branch": "package",
         "depth": 1
       },
       "qwe-qaq-luci-app": {
-        "gitUrl": "https://github.com/qwe-qaq/luci-app.git",
+        "gitUrl": "https://github.com/xiaoneiyouxi/luci-app.git",
         "branch": "main",
         "depth": 1
       }
