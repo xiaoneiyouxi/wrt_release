@@ -1,0 +1,21 @@
+name: HM2004-DU test firmware build
+
+on:
+  push:
+    branches:
+      - "💥"
+    paths:
+      - ".github/workflows/test-hm2004.yml"
+      - "wrt_core/recipes/portweaver/recipe.json"
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  build:
+    name: Build HM2004-DU PonWrt test image
+    uses: ./.github/workflows/release_wrt.yml
+    with:
+      model: lk_h3c_hm2004_du
+    secrets: inherit
