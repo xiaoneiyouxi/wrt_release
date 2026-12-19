@@ -1,0 +1,21 @@
+name: HM2004-DU test firmware build
+
+on:
+  push:
+    branches:
+      - "💥"
+    paths:
+      - ".github/workflows/build-hm2004-test.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  build-hm2004:
+    uses: ./.github/workflows/release_wrt.yml
+    with:
+      model: lk_h3c_hm2004_du
+      test_only: true
+    secrets: inherit
