@@ -124,6 +124,11 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
+      - name: Install kernel BTF build dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dwarves
+
       - name: Build System Setup
         run: sudo bash wrt_core/ci/setup_ci_environment.sh
 
