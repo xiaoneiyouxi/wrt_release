@@ -24,20 +24,20 @@
     "removeFeeds": [],
     "importPackagesRegistry": {
       "openwrt-portweaver": {
-        "gitUrl": "https://github.com/LazuliKao/openwrt-portweaver.git",
-        "branch": "package",
+        "gitUrl": "https://github.com/xiaoneiyouxi/openwrt-portweaver.git",
+        "branch": "hm2004-dashboard-test",
         "sparseRoot": null
       }
     },
     "importPackages": [
       {
         "source": "openwrt-portweaver",
-        "path": "portweaver",
+        "path": "package/portweaver",
         "packageName": "portweaver"
       },
       {
         "source": "openwrt-portweaver",
-        "path": "luci-app-portweaver",
+        "path": "package/luci-app-portweaver",
         "packageName": "luci-app-portweaver"
       }
     ],
