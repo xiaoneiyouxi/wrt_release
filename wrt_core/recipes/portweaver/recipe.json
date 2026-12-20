@@ -25,7 +25,7 @@
     "importPackagesRegistry": {
       "openwrt-portweaver": {
         "gitUrl": "https://github.com/xiaoneiyouxi/openwrt-portweaver.git",
-        "branch": "hm2004-dashboard-test",
+        "branch": "package",
         "sparseRoot": null
       }
     },
