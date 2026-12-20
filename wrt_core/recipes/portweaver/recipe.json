@@ -1,7 +1,7 @@
 {
   "$schema": "../recipe.schema.json",
   "name": "portweaver",
-  "description": "从 LazuliKao/openwrt-portweaver 导入并预装 portweaver 与 LuCI 端口管理应用",
+  "description": "从 xiaoneiyouxi/openwrt-portweaver 导入并预装 portweaver 与 LuCI 端口管理应用",
   "enabled": false,
   "phase": "pre_defconfig",
   "depends": [],
