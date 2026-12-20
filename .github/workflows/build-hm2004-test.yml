@@ -1,4 +1,5 @@
 name: HM2004-DU test firmware build
+# Rebuild after PortWeaver feed switches to its generated package branch.
 
 on:
   push:
